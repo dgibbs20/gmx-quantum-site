@@ -19,7 +19,7 @@ export default function Footer() {
               built with real people in mind.
             </p>
             <p className="mt-6 text-eyebrow !text-ivory-dim !text-[10px]">
-              GMX Quantum LLC — a subsidiary of Gibbs-McGlaston Holding Corp.
+              GMX Quantum LLC — a subsidiary of Gibbs-McGlaston Holdings Corp.
             </p>
           </div>
 
