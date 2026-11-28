@@ -18,7 +18,7 @@ export default function Company() {
           </h1>
           <p className="mt-8 max-w-2xl text-lg leading-relaxed text-ivory-dim">
             GMX Quantum LLC is the technology subsidiary of Gibbs-McGlaston
-            Holding Corp, operating alongside Gibbs-McGlaston Media Group LLC.
+            Holdings Corp., operating alongside Gibbs-McGlaston Media Group LLC.
             Each system in the portfolio — software or hardware — is built,
             validated, and held on its own record, with the same idea behind
             every one of them: build with emotional intelligence, for real people.
@@ -89,7 +89,7 @@ export default function Company() {
             <div className="mt-8 space-y-6 border-l border-line-gold pl-6">
               <div>
                 <p className="text-eyebrow !text-[10px] !text-ivory-dim">Parent</p>
-                <p className="mt-1 font-display text-lg text-ivory">Gibbs-McGlaston Holding Corp</p>
+                <p className="mt-1 font-display text-lg text-ivory">Gibbs-McGlaston Holdings Corp.</p>
               </div>
               <div>
                 <p className="text-eyebrow !text-[10px] !text-ivory-dim">Subsidiary — Technology</p>
